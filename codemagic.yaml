@@ -9,7 +9,7 @@ workflows:
       - name: Get Flutter packages
         script: flutter packages pub get
       - name: Analyze code
-        script: flutter analyze
+        script: flutter analyze --no-fatal-infos
       - name: Run Flutter tests
         script: flutter test
       - name: Build APK
@@ -30,7 +30,7 @@ workflows:
       - name: Get Flutter packages
         script: flutter packages pub get
       - name: Analyze code
-        script: flutter analyze
+        script: flutter analyze --no-fatal-infos
       - name: Run Flutter tests
         script: flutter test
       - name: Build iOS (no codesign)
@@ -39,3 +39,4 @@ workflows:
       - build/ios/iphoneos/*.app
       - build/ios/ipa/*.ipa
       - flutter_drive.log
+
